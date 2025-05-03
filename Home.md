@@ -1,6 +1,6 @@
 # Not all models are needed, but better safe then sorry I guess. 
 
-# PSP GO 05g and 06g are listed as well ( yes I know there is no UMD stuff for them ) But full regen should be listed when done.
+* PSP GO 05g and 06g are listed as well ( yes I know there is no UMD stuff for them ) But full regen should be listed when done.
 
 Table of regions we need.
 
