@@ -17,3 +17,6 @@ There is the following:
 |6| China      |          |
 |2| Japan         |   <ul><li>- [x] Full</li></ul> |<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>
 |2| Europe         |   <ul><li>- [x] Full</li></ul> |<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>|<ul><li>- [x] Full</li></ul>
+
+
+More info for regions here: https://consolemods.org/wiki/PSP:Region_Information
